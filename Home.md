@@ -1,0 +1,1 @@
+Docs hosted on https://mechy-keyboard.jkominovic.dev/docs
